@@ -1,0 +1,134 @@
+/* The following example binds the "example" animation to the <div> 
+element. The animation will last for 4 seconds, and it will gradually 
+change the background-color of the <div> element from "red" to "yellow": */
+
+
+#div1 {
+  width: 200px;
+  height: 200px;
+  background-color: rgb(196, 80, 26);
+  animation-name: example1;
+  animation-duration: 4s;
+  margin-left: 20px;
+}
+@keyframes example1 {
+  from {background-color: red;}
+  to {background-color: green;}
+}
+
+/* The following example will change the background-color of the <div> 
+element when the animation is 25% complete, 50% complete, and again
+ when the animation is 100% complete: */
+
+#div2 {
+  width: 200px;
+  height: 200px;
+  background-color: rgb(30, 109, 43);
+  animation-name: example2;
+  animation-duration: 4s;
+  margin-left:20px ;
+}
+
+@keyframes example2 {
+  0%   {background-color: red;}
+  25%  {background-color: yellow;}
+  50%  {background-color: blue;}
+  100% {background-color: green;}
+}
+/* The following example will change both the background-color and the 
+position of the <div> element when the animation is 25% 
+complete, 50% complete, and again when the animation is 100% complete: */
+
+#div3 {
+  width: 150px;
+  height: 150px;
+  position: relative;
+  background-color: rgb(0, 255, 170);
+  animation-name: example3;
+  animation-duration: 10s;
+  
+}
+
+@keyframes example3 {
+  0%   {background-color:red; left:0px; top:0px;}
+  25%  {background-color:yellow; left:950px; top:0px;}
+  50%  {background-color:blue; left:950px; top:130px;}
+  75%  {background-color:green; left:0px; top:130px;}
+  100% {background-color:red; left:0px; top:0px;}
+}
+
+
+/* The animation-delay property specifies a delay for the start of an 
+animation.
+
+The following example has a 2 seconds delay before starting the 
+animation: */
+#div4 {
+  width: 200px;
+  height: 200px;
+  position: relative;
+  background-color: rgb(15, 14, 14);
+  animation-name: commonRGBChange;
+  animation-duration: 4s;
+  animation-delay: 2s;
+  margin-left:20px ;
+}
+
+@keyframes commonRGBChange {
+  0%   {background-color: rgb(10, 14, 236);}
+  25%  {background-color: yellow;}
+  50%  {background-color: rgb(148, 23, 100);}
+  100% {background-color: rgb(10, 104, 110);}
+}
+/* In the following example, the animation will start as if it had 
+already been playing for 2 seconds: */
+#div5 {
+  width: 200px;
+  height: 200px;
+  position: relative;
+  background-color: red;
+  animation-name: commonRGBChange;
+  animation-duration: 4s;
+  animation-delay: -2s;
+  margin-left: 20px;
+}
+
+/*The animation-iteration-count property specifies the number of times
+an animation should run.
+The following example will run the animation 3 times before it 
+stops: */
+
+#div6 {
+  width: 200px;
+  height: 200px;
+  position: relative;
+  background-color: rgb(102, 29, 185);
+  animation-name: commonRGBChange;
+  animation-duration: 4s;
+  animation-iteration-count: 3;
+  margin-left: 20px;
+}
+
+/* The following example uses the value "infinite" to make the animation continue for ever: */
+#div7 {
+  width: 200px;
+  height: 200px;
+  position: relative;
+  background-color: rgb(99, 241, 123);
+  animation-name: commonRGBChange;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+  margin-left: 20px;
+}
+
+/* Run Animation in Reverse Direction or Alternate Cycles */
+
+.container {
+  display: flex;
+  flex-direction: row;
+}
+
+
+
+
+
